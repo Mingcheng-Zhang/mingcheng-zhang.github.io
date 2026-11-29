@@ -7,3 +7,7 @@ Thumbs.db
 
 # macOS metadata
 ._*
+
+# CV files (kept local only)
+assets/cv/*
+!assets/cv/README.md
